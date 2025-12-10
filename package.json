@@ -1,0 +1,24 @@
+{
+  "name": "aboki2025",
+  "version": "1.0.0",
+  "description": "aboki2025 - Crypto exchange orders contract with Uniswap integration",
+  "scripts": {
+    "deploy": "npx thirdweb deploy",
+    "build": "npx thirdweb detect"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ethers": "^4.0.3",
+    "@nomicfoundation/hardhat-verify": "^3.0.8",
+    "@openzeppelin/contracts": "^4.9.3",
+    "@thirdweb-dev/contracts": "^3.14.0",
+    "ethers": "^6.16.0",
+    "hardhat": "^3.0.17"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3"
+  },
+  "type": "module"
+}
